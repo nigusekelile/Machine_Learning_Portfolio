@@ -1,0 +1,21 @@
+# Claude Code local config
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Data files (downloaded at runtime / not part of the portfolio)
+*.db
+*.gz
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
