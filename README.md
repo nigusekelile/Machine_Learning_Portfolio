@@ -37,8 +37,8 @@ Each notebook is self-contained and built with the standard Python data-science 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/nigusekelile/Machine_Learning_Portifolio.git
-cd Machine_Learning_Portifolio
+git clone https://github.com/nigusekelile/Machine_Learning_Portfolio.git
+cd Machine_Learning_Portfolio
 
 # 2. Install dependencies
 pip install scikit-learn pandas numpy matplotlib scipy sqlalchemy jupyterlab
